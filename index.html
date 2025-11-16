@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>fares-protflio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>     
+<body>
+    <nav class="nav">
+        <div class="nav-container">
+            <div class="nav-logo"> 
+                Fares Zaraana
+            </div> 
+            
+            <!-- زر الهامبورغر للموبايل -->
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <i class="fas fa-bars"></i>
+            </button>
+           
+           <ul class="nav-links" id="navLinks">
+                <li><a href="#main" id="navMain">Main</a></li>
+                <li><a href="#projects" id="navProjects">Projects</a></li>
+                <li><a href="#about" id="navAbout">About</a></li>
+                <li><a href="#testimonials" id="navTestimonials">Testimonials</a></li>
+                <li><a href="#faq" id="navFaq">FAQ</a></li>
+                <li><a href="#contact" id="navContact">Contact</a></li>
+           </ul>
+
+           <!-- سويتش اللغات -->
+           <div class="nav-lang">
+                <button class="lang-btn active" data-lang="en">EN</button>
+                <button class="lang-btn" data-lang="ar">AR</button>
+           </div>
+        </div>
+    </nav>
+
+    <!--hero section-->
+    <section class="hero" id="main">
+        <img class="hero-background-image" src="https://images.unsplash.com/photo-1638741631188-a42a58d5499c" alt="background-image">
+        <div class="hero-gradient-overlay"></div>
+        <div class="hero-content">
+          <h1 class="hero-title" id="heroTitle">Where Vision Meets Visuals</h1>
+          <p class="hero-subtitle" id="heroSubtitle">Transforming ideas into compelling visual stories that captivate, communicate, and convert.</p>
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary" id="heroBtnExplore">Explore My Portfolio</a>
+            <a href="#contact" class="btn btn-secondary" id="heroBtnContact">Start a Project</a>
+          </div>
+          <div class="hero-meta">
+            <div class="hero-stats">
+              <div class="stat-item">
+                <span class="stat-number" id="heroExpNum">5+</span>
+                <span class="stat-label" id="heroExpLabel">Years Experience</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number" id="heroProjectsNum">120+</span>
+                <span class="stat-label" id="heroProjectsLabel">Projects Delivered</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number" id="heroClientsNum">40+</span>
+                <span class="stat-label" id="heroClientsLabel">Happy Clients</span>
+              </div>
+            </div>
+            <div class="hero-badge">
+              <span class="badge-dot"></span>
+              <span class="badge-text" id="heroBadgeText">Available for freelance projects worldwide</span>
+            </div>
+          </div>
+          <div class="hero-scroll-indicator">
+            <span id="heroScroll">Scroll to explore</span>
+            <div class="scroll-line"></div>
+          </div>
+          <div class="hero-icons">
+            <a href="https://www.instagram.com/fares_zaraana?igsh=Y3l3OW1qejEyYnFt" target="_blank"><i class="fa-brands fa-square-instagram"></i></a>
+            <a href="https://www.facebook.com/share/1K77t3v3kY/" target="_blank"><i class="fa-brands fa-square-facebook"></i></a>
+            <a href="https://wa.me/message/2XIKAEDYOOQ5F1" target="_blank"> <i class="fa-brands fa-square-whatsapp"></i></a>
+        </div>
+        </div>
+        <div class="hero-pattern"></div>
+      </section>
+    
+      <!-- Featured Projects Section -->
+      <section class="section" id="projects">
+        <div class="container">
+          <div class="section-header">
+            <div class="section-badge" id="projectsBadge">Selected Work</div>
+            <h2 class="section-title" id="projectsTitle">Design That Makes Brands Unforgettable</h2>
+            <p class="section-subtitle" id="projectsSubtitle">A curation of branding, identity, and visual design projects crafted for impactful storytelling and strong market presence.</p>
+          </div>
+    
+          <div class="projects-grid">
+            <article class="project-card project-card-featured">
+              <div class="project-thumbnail">
+                <img alt="Premium Brand Identity Design" src="https://images.unsplash.com/photo-1635776063043 89e7263a1a61?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" />
+                <div class="project-overlay"></div>
+              </div>
+              <div class="project-content">
+                <div class="project-meta">
+                  <span class="project-tag" id="proj1Tag">Brand Identity</span>
+                  <span class="project-duration" id="proj1Duration">3-week sprint</span>
+                </div>
+                <h3 class="project-title" id="proj1Title">Luxe Aura – Premium Brand Identity System</h3>
+                <p class="project-description" id="proj1Desc">Developed a complete brand system including logo, color palette, typography, and social media identity for a luxury skincare line.</p>
+                <ul class="project-highlights">
+                  <li id="proj1Item1">Custom logotype and monogram</li>
+                  <li id="proj1Item2">Complete packaging and label design</li>
+                  <li id="proj1Item3">Social media templates and guidelines</li>
+                </ul>
+                <a href="#" class="project-link" id="proj1Link">View Case Study <i class="fas fa-arrow-right"></i></a>
+              </div>
+            </article>
+    
+            <article class="project-card">
+              <div class="project-thumbnail">
+                <img alt="Social Media Campaign Design" src="https://images.unsplash.com/photo-1618005198919-d3d4b5a92eee?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" />
+              </div>
+              <div class="project-content">
+                <h3 class="project-label" id="proj2Title">Bold Social Media Campaign</h3> 
+                <p class="project-description" id="proj2Desc">A cohesive and impactful campaign for a tech startup launch, focusing on motion graphics and engaging layouts.</p>
+                <a href="#" class="project-link" id="proj2Link">View Project <i class="fas fa-external-link-alt"></i></a>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-thumbnail">
+                <img alt="Brand Strategy Presentation" src="https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" />
+              </div>
+              <div class="project-content">
+                <h3 class="project-label" id="proj3Title">Brand Strategy Visual Deck</h3>
+                <p class="project-description" id="proj3Desc">Designed a clean, professional presentation deck for a corporate brand strategy proposal.</p>
+                <a href="#" class="project-link" id="proj3Link">View Presentation <i class="fas fa-external-link-alt"></i></a>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-thumbnail">
+                <img alt="Packaging Design" src="https://images.unsplash.com/photo-1585386959984-a4155223f3f8?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" />
+              </div>
+              <div class="project-content">
+                <h3 class="project-label" id="proj4Title">Artisan Coffee Packaging</h3>
+                <p class="project-description" id="proj4Desc">Sustainable packaging design for a specialty coffee brand, focusing on eco-friendly materials and premium aesthetics.</p>
+                <a href="#" class="project-link" id="proj4Link">View Case Study <i class="fas fa-external-link-alt"></i></a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    
+      <!-- About Section -->
+      <section class="section" id="about">
+        <div class="container">
+          <div class="section-layout">
+            <div class="section-header">
+              <div class="section-badge" id="aboutBadge">About Me</div>
+              <h2 class="section-title" id="aboutTitle">Turning Concepts into Visual Systems</h2>
+              <p class="section-subtitle" id="aboutSubtitle">I specialize in creating strategic visual identities that help brands communicate their message clearly and memorably across all platforms.</p>
+            </div>
+    
+            <div class="about-grid">
+              <div class="about-card">
+                <h3 class="about-title" id="aboutRole">Creative Director & Visual Designer</h3>
+                <p class="about-text" id="aboutText">With a strong foundation in branding, layout, and digital design, I build visual narratives that connect with audiences and elevate businesses.</p>
+                <div class="about-stats">
+                  <div class="about-stat">
+                    <span class="about-stat-number" id="aboutStat1Num">50+</span>
+                    <span class="about-stat-label" id="aboutStat1Label">Brand Identities</span>
+                  </div>
+                  <div class="about-stat">
+                    <span class="about-stat-number" id="aboutStat2Num">300+</span>
+                    <span class="about-stat-label" id="aboutStat2Label">Design Deliverables</span>
+                  </div>
+                </div>
+                <div class="about-cta">
+                  <a href="#contact" class="btn btn-primary" id="aboutBtnWork">Let's Work Together</a>
+                  <button class="btn btn-ghost" id="aboutBtnCv">Download CV</button>
+                </div>
+              </div>
+    
+              <div class="about-card about-skills">
+                <h3 class="skills-title" id="skillsTitle">Core Skills & Tools</h3>
+                <div class="skills-groups">
+                  <div class="skills-group">
+                    <h4 id="skillsGroup1Title">Branding & Identity</h4>
+                    <ul>
+                      <li id="skills1Item1">Logo Design & Wordmarks</li>
+                      <li id="skills1Item2">Brand Guidelines</li>
+                      <li id="skills1Item3">Visual Systems & Assets</li>
+                      <li id="skills1Item4">Rebranding & Refresh</li>
+                    </ul>
+                  </div>
+                  <div class="skills-group">
+                    <h4 id="skillsGroup2Title">Digital & Print</h4>
+                    <ul>
+                      <li id="skills2Item1">Social Media Content</li>
+                      <li id="skills2Item2">Posters & Banners</li>
+                      <li id="skills2Item3">Flyers & Brochures</li>
+                      <li id="skills2Item4">Presentation Design</li>
+                    </ul>
+                  </div>
+                  <div class="skills-group">
+                    <h4 id="skillsGroup3Title">Tools</h4>
+                    <ul class="skills-tags">
+                      <li>Adobe Photoshop</li>
+                      <li>Adobe Illustrator</li>
+                      <li>Adobe InDesign</li>
+                      <li>Figma</li>
+                      <li>After Effects (basic motion)</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+    
+            <div class="process-section">
+              <h3 class="process-title" id="processTitle">My Design Process</h3>
+              <div class="process-grid">
+                <div class="process-step">
+                  <div class="process-icon">1</div>
+                  <h4 id="process1Title">Discovery & Strategy</h4>
+                  <p id="process1Text">Understanding your brand, goals, and target audience to build a strong creative direction.</p>
+                </div>
+                <div class="process-step">
+                  <div class="process-icon">2</div>
+                  <h4 id="process2Title">Concept Development</h4>
+                  <p id="process2Text">Exploring multiple visual approaches and presenting polished concepts for feedback.</p>
+                </div>
+                <div class="process-step">
+                  <div class="process-icon">3</div>
+                  <h4 id="process3Title">Design Execution</h4>
+                  <p id="process3Text">Refining chosen direction and building all necessary assets across platforms.</p>
+                </div>
+                <div class="process-step">
+                  <div class="process-icon">4</div>
+                  <h4 id="process4Title">Delivery & Support</h4>
+                  <p id="process4Text">Providing organized files, guidelines, and optional support for future needs.</p>
+                </div>
+              </div>
+            </div>
+    
+          </div>
+        </div>
+      </section>
+    
+      <!-- Testimonials Section -->
+      <section class="section" id="testimonials">
+        <div class="container">
+          <div class="section-header">
+            <div class="section-badge" id="testimonialsBadge">Client Feedback</div>
+            <h2 class="section-title" id="testimonialsTitle">What Clients Are Saying</h2>
+            <p class="section-subtitle" id="testimonialsSubtitle">I've had the privilege of working with ambitious brands and dedicated business owners across different industries.</p>
+          </div>
+    
+          <div class="testimonials-grid">
+            <article class="testimonial-card">
+              <div class="testimonial-rating">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star-half-alt"></i>
+              </div>
+              <p class="testimonial-text" id="test1Text">"Fares completely transformed our brand identity. The new logo and visual direction helped us appear more professional and trustworthy to our clients."</p>
+              <div class="testimonial-author">
+                <div class="author-avatar">AA</div>
+                <div class="author-info">
+                  <h4 id="test1Name">Ahmad Al-Sayed</h4>
+                  <p id="test1Role">Founder, NovaTech Solutions</p>
+                </div>
+              </div>
+            </article>
+    
+            <article class="testimonial-card">
+              <div class="testimonial-rating">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+              </div>
+              <p class="testimonial-text" id="test2Text">"Fast, professional, and creative. The social media designs helped us grow our engagement and create a consistent online presence."</p>
+              <div class="testimonial-author">
+                <div class="author-avatar">RM</div>
+                <div class="author-info">
+                  <h4 id="test2Name">Rania Mansour</h4>
+                  <p id="test2Role">Marketing Manager, Bloom Beauty</p>
+                </div>
+              </div>
+            </article>
+    
+            <article class="testimonial-card">
+              <div class="testimonial-rating">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+              </div>
+              <p class="testimonial-text" id="test3Text">"The attention to detail and understanding of our brand values made the collaboration very smooth. Highly recommended!"</p>
+              <div class="testimonial-author">
+                <div class="author-avatar">KS</div>
+                <div class="author-info">
+                  <h4 id="test3Name">Khaled Samir</h4>
+                  <p id="test3Role">Owner, Craft Coffee Roasters</p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    
+      <!-- FAQ Section -->
+      <section class="section" id="faq">
+        <div class="container">
+          <div class="section-header">
+            <div class="section-badge" id="faqBadge">FAQ</div>
+            <h2 class="section-title" id="faqTitle">Frequently Asked Questions</h2>
+            <p class="section-subtitle" id="faqSubtitle">Here are some common questions clients ask before we start working together.</p>
+          </div>
+    
+          <div class="faq-grid">
+            <div class="faq-item">
+              <button class="faq-question">
+                <span id="faqQ1">What is your typical project timeline?</span>
+                <span class="faq-toggle"><i class="fas fa-chevron-down"></i></span>
+              </button>
+              <div class="faq-answer">
+                <p id="faqA1">Most branding projects take between 2–4 weeks depending on the scope. Smaller design tasks can be completed in a few days.</p>
+              </div>
+            </div>
+    
+            <div class="faq-item">
+              <button class="faq-question">
+                <span id="faqQ2">How do we communicate during the project?</span>
+                <span class="faq-toggle"><i class="fas fa-chevron-down"></i></span>
+              </button>
+              <div class="faq-answer">
+                <p id="faqA2">We can communicate through email, WhatsApp, or scheduled video calls depending on your preference.</p>
+              </div>
+            </div>
+    
+            <div class="faq-item">
+              <button class="faq-question">
+                <span id="faqQ3">Do you offer ongoing design support?</span>
+                <span class="faq-toggle"><i class="fas fa-chevron-down"></i></span>
+              </button>
+              <div class="faq-answer">
+                <p id="faqA3">Yes, I offer ongoing support packages for social media content, print materials, and brand updates.</p>
+              </div>
+            </div>
+    
+            <div class="faq-item">
+              <button class="faq-question">
+                <span id="faqQ4">What files do I receive at the end of the project?</span>
+                <span class="faq-toggle"><i class="fas fa-chevron-down"></i></span>
+              </button>
+              <div class="faq-answer">
+                <p id="faqA4">You'll receive all necessary files for print and digital use (PNG, JPG, PDF, SVG, etc.), as well as editable source files if requested.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    
+      <!-- Contact Section -->
+      <section class="section" id="contact">
+        <div class="container">
+          <div class="section-header">
+            <div class="section-badge" id="contactBadge">Contact</div>
+            <h2 class="section-title" id="contactTitle">Let's Create Something Memorable</h2>
+            <p class="section-subtitle" id="contactSubtitle">Share your project details and I'll get back to you with next steps and availability.</p>
+          </div>
+    
+          <div class="contact-grid">
+            <div class="contact-card">
+              <h3 class="contact-title" id="contactBoxTitle">Tell Me About Your Project</h3>
+              <p class="contact-text" id="contactBoxText">Whether you're building a new brand or refreshing an existing one, I'm here to help bring your vision to life.</p>
+              <div class="contact-details">
+                <div class="contact-detail">
+                  <i class="fas fa-map-marker-alt"></i>
+                  <div>
+                    <h4 id="contactLocTitle">Based in</h4>
+                    <p id="contactLocText">Gaza, Palestine – working with clients worldwide</p>
+                  </div>
+                </div>
+                <div class="contact-detail">
+                  <i class="fas fa-envelope"></i>
+                  <div>
+                    <h4 id="contactEmailTitle">Email</h4>
+                    <p>fares@graphicdesigner.com</p>
+                  </div>
+                </div>
+                <div class="contact-detail">
+                  <i class="fas fa-clock"></i>
+                  <div>
+                    <h4 id="contactTimeTitle">Response Time</h4>
+                    <p id="contactTimeText">Within 24–48 hours</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+    
+            <form class="contact-form">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="name" id="labelName">Full Name</label>
+                  <input id="name" placeholder="Ali Hassan" type="text" />
+                </div>
+                <div class="form-group">
+                  <label for="email" id="labelEmail">Email Address</label>
+                  <input id="email" placeholder="you@example.com" type="email" />
+                </div>
+              </div>
+    
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="company" id="labelCompany">Company / Brand (optional)</label>
+                  <input id="company" placeholder="Brand or business name" type="text" />
+                </div>
+                <div class="form-group">
+                  <label for="budget" id="labelBudget">Estimated Budget</label>
+                  <select id="budget">
+                    <option value="" id="budgetOpt0">Select a range</option>
+                    <option value="basic" id="budgetOpt1">$200 - $500</option>
+                    <option value="standard" id="budgetOpt2">$500 - $1000</option>
+                    <option value="premium" id="budgetOpt3">$1000+</option>
+                  </select>
+                </div>
+              </div>
+    
+              <div class="form-group">
+                <label id="labelHelp">What do you need help with?</label>
+                <div class="checkbox-group">
+                  <label><input type="checkbox" /> <span id="help1">Brand Identity</span></label>
+                  <label><input type="checkbox" /> <span id="help2">Social Media Design</span></label>
+                  <label><input type="checkbox" /> <span id="help3">Print Materials</span></label>
+                  <label><input type="checkbox" /> <span id="help4">Presentation Design</span></label>
+                </div>
+              </div>
+    
+              <div class="form-group">
+                <label for="timeline" id="labelTimeline">Ideal Timeline</label>
+                <div class="radio-group">
+                  <label><input name="timeline" type="radio" /> <span id="timeOpt1">Flexible</span></label>
+                  <label><input name="timeline" type="radio" /> <span id="timeOpt2">1–2 weeks</span></label>
+                  <label><input name="timeline" type="radio" /> <span id="timeOpt3">3–4 weeks</span></label>
+                  <label><input name="timeline" type="radio" /> <span id="timeOpt4">1–2 months</span></label>
+                </div>
+              </div>
+    
+              <div class="form-group">
+                <label for="message" id="labelMessage">Project Details</label>
+                <textarea id="message" placeholder="Tell me about your project, goals, and any ideas you already have."></textarea>
+              </div>
+    
+              <button class="btn btn-primary btn-full" type="submit" id="formSubmit">
+                Submit Request <i class="fas fa-paper-plane"></i>
+              </button>
+    
+              <p class="form-footnote" id="formFootnote">
+                By submitting this form, you're not committing to anything yet — this is just the first step to start the conversation.
+              </p>
+            </form>
+          </div>
+    
+          <div class="contact-footer">
+            <p id="contactFooterText">Prefer email? Reach me directly at <a href="mailto:fares@graphicdesigner.com">fares@graphicdesigner.com</a></p>
+          </div>
+        </div>
+      </section>
+    
+      <!-- Footer -->
+      <footer class="footer">
+        <div class="container">
+          <p id="footerCopy">&copy; 2025 Fares Zaraana. All rights reserved.</p>
+          <div class="footer-social">
+                   <a href="https://www.instagram.com/fares_zaraana?igsh=Y3l3OW1qejEyYnFt" target="_blank"><i class="fa-brands fa-square-instagram"></i></a>
+                    <a href="https://www.facebook.com/share/1K77t3v3kY/" target="_blank"><i class="fa-brands fa-square-facebook"></i></a>
+                    <a href="https://wa.me/message/2XIKAEDYOOQ5F1" target="_blank"> <i class="fa-brands fa-square-whatsapp"></i></a>
+          </div>
+        </div>
+      </footer>
+      <script src="script.js"></script>
+    
+</body>
+</html>
